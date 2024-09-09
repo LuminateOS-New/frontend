@@ -1,0 +1,33 @@
+# Note to all contributors:
+# Please ensure you check the .gitignore file before
+# commiting any changes to the repository.
+# I will reject any PR that includes changes to the
+# .gitignore file, or contains build files / modules.
+
+# build output
+dist/
+
+# generated types
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.production
+
+# macOS-specific files
+.DS_Store
+
+# jetbrains setting folder
+.idea/
+
+# vscode settings
+.vscode/
