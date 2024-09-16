@@ -1,7 +1,7 @@
 # Luminate Frontend Website
 
-Production Link: **Unavailable**
-Development Link: [https://frontend-platform-luminateos-dev.pages.dev/](https://frontend-platform-luminateos-dev.pages.dev/)
+> Production Link: **Unavailable**
+> Development Link: [https://frontend-platform-luminateos-dev.pages.dev/](https://frontend-platform-luminateos-dev.pages.dev/)
 
 **🚧 THIS PROJECT IS UNDER CONSTRUCTION 🚧**
 
@@ -36,7 +36,7 @@ You can make contributions to Luminate's frontend website by making pull request
 
 If you have never contributed to a GitHub repository before, you can follow [this guide](https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project) to get started.
 
-![NOTE]
+> ![NOTE]
 > DO NOT make pull requests to the 'prod' branch. They will be rejected.
 
 ## License
