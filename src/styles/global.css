@@ -11,5 +11,28 @@
 }
 
 .section-title {
+    color: #8A00DE;
     text-transform: uppercase;
 }
+
+.section-item {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+}
+  
+.section-item::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: black;
+    transition: width 0.3s ease;
+}
+  
+.section-item:hover::after {
+    width: 100%;
+}
+  
