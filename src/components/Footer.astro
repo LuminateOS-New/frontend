@@ -62,20 +62,13 @@ const { branch, commitSHA, fullCommitSHA } = Astro.props;
       </div>
     </div>
     <div class="mt-8 text-center">
-      <p>
-        {branch}@{branch !== 'local' && fullCommitSHA !== 'unknown' ? (
-          <a
-            href={`https://github.com/Luminate-OS/frontend/tree/${fullCommitSHA}`}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {commitSHA}
-          </a>
-        ) : (
-          commitSHA
-        )}{' '}
-        &copy; 2024 Luminate Contributors
-      </p>
+        <p>
+            {branch}@{branch !== 'local' && fullCommitSHA !== 'unknown' ? (
+              <a href={`https://github.com/Luminate-OS/frontend/tree/${fullCommitSHA}`} target="_blank" rel="noopener noreferrer">{commitSHA}</a>
+            ) : (
+              commitSHA
+            )} &copy; 2024 Luminate Contributors
+          </p>
     </div>
   </div>
 </footer>
