@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 
 let branch = import.meta.env.CF_PAGES_BRANCH || 'local';
@@ -31,6 +32,7 @@ if (branch === 'local') {
     />
   </head>
   <body class="font-figtree flex flex-col min-h-screen">
+    <Navbar />
     <main class="flex-grow">
       <slot />
     </main>
