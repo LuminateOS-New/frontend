@@ -104,24 +104,28 @@
   /* Responsive Styles */
   @media (max-width: 768px) {
     ul {
-      display: none;
       flex-direction: column;
       position: absolute;
       top: 100%;
       right: 0;
       background-color: white;
       width: 100%;
-      padding: 1rem 2rem;
-      opacity: 0;
-      max-height: 0;
+      padding: 0;
       overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+      transform: translateY(-20px);
       transition: all 0.3s ease-in-out;
     }
 
+    ul li {
+      padding: 1rem 2rem;
+    }
+
     ul.active {
-      display: flex;
-      opacity: 1;
       max-height: 500px;
+      opacity: 1;
+      transform: translateY(0);
     }
 
     nav {
@@ -178,7 +182,7 @@
       menuToggle.classList.toggle('active');
 
       const isExpanded = this.getAttribute('aria-expanded') === 'true';
-      this.setAttribute('aria-expanded', !isExpanded);
+      this.setAttribute('aria-expanded', String(!isExpanded));
     });
   }
 </script>
