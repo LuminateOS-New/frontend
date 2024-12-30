@@ -32,7 +32,7 @@
             "instagram": "Instagram"
         },
         "meta": {
-            "contributors": "&copy; 2024 Contribuitorii Luminate",
+            "contributors": "&copy; 2025 Contribuitorii Luminate",
             "branch_commit": "{branch}@{commitSHA}",
             "commit_link": "https://github.com/Luminate-OS/frontend/tree/{fullCommitSHA}"
         }
