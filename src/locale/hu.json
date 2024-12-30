@@ -1,0 +1,51 @@
+{
+    "footer": {
+        "title": "Luminate",
+        "company": {
+            "title": "Cég",
+            "about": "Rólunk",
+            "blog": "Blog",
+            "donate": "Adományozás",
+            "apply": "Jelentkezés"
+        },
+        "luminate_os": {
+            "title": "Luminate OS",
+            "installation": "Telepítés",
+            "downloads": "Letöltések",
+            "information": "Információk",
+            "apps": "Alkalmazások"
+        },
+        "support": {
+            "title": "Támogatás",
+            "discord": "Discord",
+            "contact_us": "Kapcsolat",
+            "faq": "GYIK"
+        },
+        "legal": {
+            "title": "Jogi",
+            "privacy": "Adatvédelem",
+            "terms": "Feltételek"
+        },
+        "social": {
+            "discord": "Discord",
+            "twitter": "Twitter",
+            "instagram": "Instagram"
+        },
+        "meta": {
+            "contributors": "&copy; 2024 Luminate közreműködők",
+            "branch_commit": "{branch}@{commitSHA}",
+            "commit_link": "https://github.com/Luminate-OS/frontend/tree/{fullCommitSHA}"
+        }
+    },
+    "navbar": {
+        "discover_luminate": "Fedezze fel a Luminate-t",
+        "luminate_os": "Luminate OS",
+        "support": "Támogatás",
+        "download": "Letöltés",
+        "download_icon_alt": "Letöltési ikon",
+        "logo_alt": "Luminate logó",
+        "menu_toggle": {
+            "aria_label": "Navigáció átkapcsolása"
+        }
+    }
+}

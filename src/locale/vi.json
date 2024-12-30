@@ -1,0 +1,51 @@
+{
+    "footer": {
+        "title": "Luminate",
+        "company": {
+            "title": "Công ty",
+            "about": "Về chúng tôi",
+            "blog": "Blog",
+            "donate": "Quyên góp",
+            "apply": "Ứng tuyển"
+        },
+        "luminate_os": {
+            "title": "Luminate OS",
+            "installation": "Cài đặt",
+            "downloads": "Tải xuống",
+            "information": "Thông tin",
+            "apps": "Ứng dụng"
+        },
+        "support": {
+            "title": "Hỗ trợ",
+            "discord": "Discord",
+            "contact_us": "Liên hệ chúng tôi",
+            "faq": "FAQ"
+        },
+        "legal": {
+            "title": "Pháp lý",
+            "privacy": "Quyền riêng tư",
+            "terms": "Điều khoản"
+        },
+        "social": {
+            "discord": "Discord",
+            "twitter": "Twitter",
+            "instagram": "Instagram"
+        },
+        "meta": {
+            "contributors": "&copy; 2024 Những người đóng góp Luminate",
+            "branch_commit": "{branch}@{commitSHA}",
+            "commit_link": "https://github.com/Luminate-OS/frontend/tree/{fullCommitSHA}"
+        }
+    },
+    "navbar": {
+        "discover_luminate": "Khám phá Luminate",
+        "luminate_os": "Luminate OS",
+        "support": "Hỗ trợ",
+        "download": "Tải xuống",
+        "download_icon_alt": "Biểu tượng Tải xuống",
+        "logo_alt": "Logo Luminate",
+        "menu_toggle": {
+            "aria_label": "Chuyển đổi điều hướng"
+        }
+    }
+}

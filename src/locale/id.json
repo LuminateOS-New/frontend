@@ -1,0 +1,51 @@
+{
+    "footer": {
+        "title": "Luminate",
+        "company": {
+            "title": "Perusahaan",
+            "about": "Tentang",
+            "blog": "Blog",
+            "donate": "Donasi",
+            "apply": "Lamar"
+        },
+        "luminate_os": {
+            "title": "Luminate OS",
+            "installation": "Instalasi",
+            "downloads": "Unduhan",
+            "information": "Informasi",
+            "apps": "Aplikasi"
+        },
+        "support": {
+            "title": "Dukungan",
+            "discord": "Discord",
+            "contact_us": "Hubungi Kami",
+            "faq": "FAQ"
+        },
+        "legal": {
+            "title": "Legal",
+            "privacy": "Privasi",
+            "terms": "Syarat"
+        },
+        "social": {
+            "discord": "Discord",
+            "twitter": "Twitter",
+            "instagram": "Instagram"
+        },
+        "meta": {
+            "contributors": "&copy; 2024 Kontributor Luminate",
+            "branch_commit": "{branch}@{commitSHA}",
+            "commit_link": "https://github.com/Luminate-OS/frontend/tree/{fullCommitSHA}"
+        }
+    },
+    "navbar": {
+        "discover_luminate": "Temukan Luminate",
+        "luminate_os": "Luminate OS",
+        "support": "Dukungan",
+        "download": "Unduh",
+        "download_icon_alt": "Ikon Unduh",
+        "logo_alt": "Logo Luminate",
+        "menu_toggle": {
+            "aria_label": "Alihkan Navigasi"
+        }
+    }
+}

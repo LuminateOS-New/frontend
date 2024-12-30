@@ -1,0 +1,51 @@
+{
+    "footer": {
+        "title": "Luminate",
+        "company": {
+            "title": "Компания",
+            "about": "О нас",
+            "blog": "Блог",
+            "donate": "Пожертвовать",
+            "apply": "Подать заявку"
+        },
+        "luminate_os": {
+            "title": "Luminate OS",
+            "installation": "Установка",
+            "downloads": "Загрузки",
+            "information": "Информация",
+            "apps": "Приложения"
+        },
+        "support": {
+            "title": "Поддержка",
+            "discord": "Discord",
+            "contact_us": "Свяжитесь с нами",
+            "faq": "FAQ"
+        },
+        "legal": {
+            "title": "Правовая информация",
+            "privacy": "Конфиденциальность",
+            "terms": "Условия"
+        },
+        "social": {
+            "discord": "Discord",
+            "twitter": "Twitter",
+            "instagram": "Instagram"
+        },
+        "meta": {
+            "contributors": "&copy; 2024 Участники проекта Luminate",
+            "branch_commit": "{branch}@{commitSHA}",
+            "commit_link": "https://github.com/Luminate-OS/frontend/tree/{fullCommitSHA}"
+        }
+    },
+    "navbar": {
+        "discover_luminate": "Откройте для себя Luminate",
+        "luminate_os": "Luminate OS",
+        "support": "Поддержка",
+        "download": "Скачать",
+        "download_icon_alt": "Значок загрузки",
+        "logo_alt": "Логотип Luminate",
+        "menu_toggle": {
+            "aria_label": "Переключить навигацию"
+        }
+    }
+}

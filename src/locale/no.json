@@ -1,0 +1,51 @@
+{
+    "footer": {
+        "title": "Luminate",
+        "company": {
+            "title": "Firma",
+            "about": "Om oss",
+            "blog": "Blogg",
+            "donate": "Doner",
+            "apply": "Søk"
+        },
+        "luminate_os": {
+            "title": "Luminate OS",
+            "installation": "Installasjon",
+            "downloads": "Nedlastinger",
+            "information": "Informasjon",
+            "apps": "Apper"
+        },
+        "support": {
+            "title": "Støtte",
+            "discord": "Discord",
+            "contact_us": "Kontakt oss",
+            "faq": "FAQ"
+        },
+        "legal": {
+            "title": "Juridisk",
+            "privacy": "Personvern",
+            "terms": "Vilkår"
+        },
+        "social": {
+            "discord": "Discord",
+            "twitter": "Twitter",
+            "instagram": "Instagram"
+        },
+        "meta": {
+            "contributors": "&copy; 2024 Bidragsytere til Luminate",
+            "branch_commit": "{branch}@{commitSHA}",
+            "commit_link": "https://github.com/Luminate-OS/frontend/tree/{fullCommitSHA}"
+        }
+    },
+    "navbar": {
+        "discover_luminate": "Oppdag Luminate",
+        "luminate_os": "Luminate OS",
+        "support": "Støtte",
+        "download": "Last ned",
+        "download_icon_alt": "Nedlastingsikon",
+        "logo_alt": "Luminate-logo",
+        "menu_toggle": {
+            "aria_label": "Bytt navigasjon"
+        }
+    }
+}

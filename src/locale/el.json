@@ -1,0 +1,51 @@
+{
+    "footer": {
+        "title": "Luminate",
+        "company": {
+            "title": "Εταιρεία",
+            "about": "Σχετικά",
+            "blog": "Ιστολόγιο",
+            "donate": "Δωρεά",
+            "apply": "Αίτηση"
+        },
+        "luminate_os": {
+            "title": "Luminate OS",
+            "installation": "Εγκατάσταση",
+            "downloads": "Λήψεις",
+            "information": "Πληροφορίες",
+            "apps": "Εφαρμογές"
+        },
+        "support": {
+            "title": "Υποστήριξη",
+            "discord": "Discord",
+            "contact_us": "Επικοινωνία",
+            "faq": "Συχνές Ερωτήσεις"
+        },
+        "legal": {
+            "title": "Νομικά",
+            "privacy": "Απόρρητο",
+            "terms": "Όροι"
+        },
+        "social": {
+            "discord": "Discord",
+            "twitter": "Twitter",
+            "instagram": "Instagram"
+        },
+        "meta": {
+            "contributors": "&copy; 2024 Συνεργάτες του Luminate",
+            "branch_commit": "{branch}@{commitSHA}",
+            "commit_link": "https://github.com/Luminate-OS/frontend/tree/{fullCommitSHA}"
+        }
+    },
+    "navbar": {
+        "discover_luminate": "Ανακαλύψτε το Luminate",
+        "luminate_os": "Luminate OS",
+        "support": "Υποστήριξη",
+        "download": "Λήψη",
+        "download_icon_alt": "Εικονίδιο λήψης",
+        "logo_alt": "Λογότυπο Luminate",
+        "menu_toggle": {
+            "aria_label": "Εναλλαγή πλοήγησης"
+        }
+    }
+}
