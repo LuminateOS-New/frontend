@@ -30,37 +30,39 @@ if (branch === 'local') {
       href="https://fonts.googleapis.com/css2?family=Figtree&display=swap"
       rel="stylesheet"
     />
-    <script async src="https://theapicompany.com/deviceAPI2.js"></script>
     <script>
-      function deviceAPIcallback(result) {
-        let deviceInfo = "";
+      document.addEventListener('DOMContentLoaded', () => {
+        const messageElement = document.getElementById('top-message');
 
+        let deviceInfo = "Unable to detect Android device.";
         try {
-          if (result.deviceName && result.deviceType) {
-            deviceInfo = `You are using a ${result.deviceType}: ${result.deviceName}`;
+          const userAgent = window.navigator.userAgent;
+          if (userAgent.includes("Android")) {
+            const androidUserAgentString = userAgent.slice(userAgent.indexOf("Android"));
+            const androidDeviceName = androidUserAgentString.slice(
+              androidUserAgentString.indexOf("; ") + 2,
+              androidUserAgentString.indexOf(")")
+            );
+            deviceInfo = `You are viewing this site on an Android device: ${androidDeviceName}`;
           } else {
-            deviceInfo = "Unable to detect device details.";
+            deviceInfo = "This is not an Android device.";
           }
         } catch (error) {
-          console.error("Error processing deviceAPIcallback: ", error);
-          deviceInfo = "An error occurred while detecting the device.";
+          console.error("Error detecting Android device:", error);
         }
 
-        const deviceInfoElement = document.createElement('div');
-        deviceInfoElement.id = 'device-info';
-        deviceInfoElement.className = 'bg-light-blue border border-dark-blue text-center rounded-md p-4 shadow-md mb-4';
-        deviceInfoElement.innerText = deviceInfo;
-
-        const navbar = document.querySelector('nav');
-        if (navbar) {
-          navbar.parentNode.insertBefore(deviceInfoElement, navbar);
+        if (messageElement) {
+          messageElement.innerText = deviceInfo;
         } else {
-          console.warn("Navbar element not found. Unable to display device information above it.");
+          console.warn("Top message element not found.");
         }
-      }
+      });
     </script>
   </head>
   <body class="font-figtree flex flex-col min-h-screen">
+    <div id="top-message" class="bg-light-blue border border-dark-blue text-center rounded-md p-4 shadow-md mb-4">
+      Detecting your device...
+    </div>
     <Navbar />
     <main class="flex-grow">
       <slot />
