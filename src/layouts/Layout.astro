@@ -39,10 +39,9 @@ if (branch === 'local') {
           const userAgent = window.navigator.userAgent;
           if (userAgent.includes("Android")) {
             const androidUserAgentString = userAgent.slice(userAgent.indexOf("Android"));
-            const androidDeviceName = androidUserAgentString.slice(
-              androidUserAgentString.indexOf("; ") + 2,
-              androidUserAgentString.indexOf(")")
-            );
+            const startIdx = androidUserAgentString.indexOf("; ") + 2;
+            const endIdx = androidUserAgentString.indexOf(")", startIdx);
+            const androidDeviceName = androidUserAgentString.slice(startIdx, endIdx).trim();
             deviceInfo = `${androidDeviceName}`;
           } else {
             deviceInfo = "This is not an Android device.";
