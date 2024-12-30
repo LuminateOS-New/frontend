@@ -1,0 +1,52 @@
+{
+    "footer": {
+      "title": "Luminate",
+      "company": {
+        "title": "Company",
+        "about": "About",
+        "blog": "Blog",
+        "donate": "Donate",
+        "apply": "Apply"
+      },
+      "luminate_os": {
+        "title": "Luminate OS",
+        "installation": "Installation",
+        "downloads": "Downloads",
+        "information": "Information",
+        "apps": "Apps"
+      },
+      "support": {
+        "title": "Support",
+        "discord": "Discord",
+        "contact_us": "Contact Us",
+        "faq": "FAQ"
+      },
+      "legal": {
+        "title": "Legal",
+        "privacy": "Privacy",
+        "terms": "Terms"
+      },
+      "social": {
+        "discord": "Discord",
+        "twitter": "Twitter",
+        "instagram": "Instagram"
+      },
+      "meta": {
+        "contributors": "&copy; 2024 Luminate Contributors",
+        "branch_commit": "{branch}@{commitSHA}",
+        "commit_link": "https://github.com/Luminate-OS/frontend/tree/{fullCommitSHA}"
+      }
+    },
+    "navbar": {
+      "discover_luminate": "Discover Luminate",
+      "luminate_os": "Luminate OS",
+      "support": "Support",
+      "download": "Download",
+      "download_icon_alt": "Download Icon",
+      "logo_alt": "Luminate Logo",
+      "menu_toggle": {
+        "aria_label": "Toggle navigation"
+      }
+    }
+  }
+  

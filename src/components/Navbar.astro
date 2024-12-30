@@ -1,24 +1,26 @@
 ---
+import en from "./src/locale/en.json";
 ---
+
 <nav id="navbar">
   <div class="logo">
-    <img src="/images/logo.png" alt="Luminate Logo" />
+    <img src="/images/logo.png" alt={en.navbar.logo_alt} />
   </div>
 
-  <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+  <button class="menu-toggle" id="menu-toggle" aria-label={en.navbar.menu_toggle.aria_label} aria-expanded="false">
     <span></span>
     <span></span>
     <span></span>
   </button>
 
   <ul id="nav-menu">
-    <li><a href="/about">Discover Luminate</a></li>
-    <li><a href="/os">Luminate OS</a></li>
-    <li><a href="/support">Support</a></li>
+    <li><a href="/about">{en.navbar.discover_luminate}</a></li>
+    <li><a href="/os">{en.navbar.luminate_os}</a></li>
+    <li><a href="/support">{en.navbar.support}</a></li>
     <li>
       <button class="download-btn">
-        Download
-        <img src="/images/dwnl.svg" alt="Download Icon" />
+        {en.navbar.download}
+        <img src="/images/dwnl.svg" alt={en.navbar.download_icon_alt} />
       </button>
     </li>
   </ul>
