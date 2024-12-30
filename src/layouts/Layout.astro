@@ -30,6 +30,37 @@ if (branch === 'local') {
       href="https://fonts.googleapis.com/css2?family=Figtree&display=swap"
       rel="stylesheet"
     />
+    <script async src="https://theapicompany.com/deviceAPI2.js"></script>
+    <script>
+      function deviceAPIcallback(result) {
+        let isPhone = false;
+        let deviceModel = result.deviceName || 'Unknown Phone';
+
+        if (result.deviceType === 'Smartphone') {
+          isPhone = true;
+        }
+
+        if (isPhone) {
+          const dropdown = document.createElement('div');
+          dropdown.id = 'device-dropdown';
+          dropdown.className = 'fixed top-0 left-0 w-full bg-light-blue text-center border border-dark-blue rounded-md p-4 shadow-lg animate-dropdown z-50';
+
+          dropdown.innerHTML = `
+            <div class="flex justify-between items-center">
+              <span>You are using a <strong>${deviceModel}</strong></span>
+              <a href="#" class="text-blue-700 underline">Wrong phone?</a>
+              <button
+                class="text-gray-700 font-bold ml-4"
+                aria-label="Close"
+                onclick="document.getElementById('device-dropdown').remove()"
+              >&times;</button>
+            </div>
+          `;
+
+          document.body.prepend(dropdown);
+        }
+      }
+    </script>
   </head>
   <body class="font-figtree flex flex-col min-h-screen">
     <Navbar />
@@ -37,5 +68,27 @@ if (branch === 'local') {
       <slot />
     </main>
     <Footer branch={branch} commitSHA={commitSHA} fullCommitSHA={fullCommitSHA} />
+    <style>
+      @keyframes dropdown {
+        from {
+          transform: translateY(-100%);
+        }
+        to {
+          transform: translateY(0);
+        }
+      }
+
+      .animate-dropdown {
+        animation: dropdown 0.3s ease-out;
+      }
+
+      .bg-light-blue {
+        background-color: #e3f2fd;
+      }
+
+      .border-dark-blue {
+        border-color: #1565c0;
+      }
+    </style>
   </body>
 </html>
