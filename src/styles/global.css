@@ -1,115 +1,37 @@
-@font-face {
-  font-family: 'Satoshi';
-  font-style: normal;
-  font-weight: 400;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-Regular.woff) format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  font-style: italic;
-  font-weight: 400;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-Italic.woff) format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  font-style: normal;
-  font-weight: 300;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-Light.woff) format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  font-style: italic;
-  font-weight: 300;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-LightItalic.woff) format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  font-style: normal;
-  font-weight: 500;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-Medium.woff) format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  font-style: italic;
-  font-weight: 500;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-MediumItalic.woff) format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  font-style: normal;
-  font-weight: 700;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-Bold.woff) format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  font-style: italic;
-  font-weight: 700;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-BoldItalic.woff) format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  font-style: normal;
-  font-weight: 900;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-Black.woff) format('woff');
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Satoshi';
-  font-style: italic;
-  font-weight: 900;
-  src: local('Satoshi'), url(https://fonts.cdnfonts.com/s/85546/Satoshi-BlackItalic.woff) format('woff');
-  font-display: swap;
-}
-
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;700;900&display=swap');
 
 body {
-  font-family: Satoshi, sans-serif;
+  font-family: 'Figtree', sans-serif;
   background-color: white;
 }
 
 .section-title {
-    color: #8A00DE;
-    text-transform: uppercase;
+  color: #8A00DE;
+  text-transform: uppercase;
 }
 
 .section-item {
-    position: relative;
-    display: inline-block;
-    text-decoration: none;
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
 }
-  
+
 .section-item::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 2px;
-    left: 0;
-    bottom: 0;
-    background-color: black;
-    transition: width 0.3s ease;
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: black;
+  transition: width 0.3s ease;
 }
-  
+
 .section-item:hover::after {
-    width: 100%;
+  width: 100%;
 }
-  
+
+/* directives (don't modify) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
