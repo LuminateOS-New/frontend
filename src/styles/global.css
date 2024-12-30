@@ -139,6 +139,9 @@ body {
 
 /* mobile-specific styles */
 @media (max-width: 768px) {
+  .page-content {
+    padding: 0 1rem 0 1rem;
+  }
   #nav-menu {
     flex-direction: column;
     position: absolute;
