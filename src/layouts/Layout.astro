@@ -33,31 +33,29 @@ if (branch === 'local') {
     <script async src="https://theapicompany.com/deviceAPI2.js"></script>
     <script>
       function deviceAPIcallback(result) {
-        let isPhone = false;
-        let deviceModel = result.deviceName || 'Unknown Phone';
+        let deviceInfo = "";
 
-        if (result.deviceType === 'Smartphone') {
-          isPhone = true;
+        try {
+          if (result.deviceName && result.deviceType) {
+            deviceInfo = `You are using a ${result.deviceType}: ${result.deviceName}`;
+          } else {
+            deviceInfo = "Unable to detect device details.";
+          }
+        } catch (error) {
+          console.error("Error processing deviceAPIcallback: ", error);
+          deviceInfo = "An error occurred while detecting the device.";
         }
 
-        if (isPhone) {
-          const dropdown = document.createElement('div');
-          dropdown.id = 'device-dropdown';
-          dropdown.className = 'fixed top-0 left-0 w-full bg-light-blue text-center border border-dark-blue rounded-md p-4 shadow-lg animate-dropdown z-50';
+        const deviceInfoElement = document.createElement('div');
+        deviceInfoElement.id = 'device-info';
+        deviceInfoElement.className = 'bg-light-blue border border-dark-blue text-center rounded-md p-4 shadow-md mb-4';
+        deviceInfoElement.innerText = deviceInfo;
 
-          dropdown.innerHTML = `
-            <div class="flex justify-between items-center">
-              <span>You are using a <strong>${deviceModel}</strong></span>
-              <a href="#" class="text-blue-700 underline">Wrong phone?</a>
-              <button
-                class="text-gray-700 font-bold ml-4"
-                aria-label="Close"
-                onclick="document.getElementById('device-dropdown').remove()"
-              >&times;</button>
-            </div>
-          `;
-
-          document.body.prepend(dropdown);
+        const navbar = document.querySelector('nav');
+        if (navbar) {
+          navbar.parentNode.insertBefore(deviceInfoElement, navbar);
+        } else {
+          console.warn("Navbar element not found. Unable to display device information above it.");
         }
       }
     </script>
@@ -69,25 +67,24 @@ if (branch === 'local') {
     </main>
     <Footer branch={branch} commitSHA={commitSHA} fullCommitSHA={fullCommitSHA} />
     <style>
-      @keyframes dropdown {
-        from {
-          transform: translateY(-100%);
-        }
-        to {
-          transform: translateY(0);
-        }
-      }
-
-      .animate-dropdown {
-        animation: dropdown 0.3s ease-out;
-      }
-
       .bg-light-blue {
         background-color: #e3f2fd;
       }
 
       .border-dark-blue {
         border-color: #1565c0;
+      }
+
+      .shadow-md {
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+
+      .rounded-md {
+        border-radius: 0.375rem;
+      }
+
+      .mb-4 {
+        margin-bottom: 1rem;
       }
     </style>
   </body>
