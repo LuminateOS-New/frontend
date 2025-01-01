@@ -2,7 +2,7 @@
     "footer": {
       "title": "Luminate",
       "company": {
-        "title": "Company",
+        "title": "Group",
         "about": "About",
         "blog": "Blog",
         "donate": "Donate",
@@ -38,8 +38,8 @@
       }
     },
     "navbar": {
-      "discover_luminate": "Discover Luminate",
-      "luminate_os": "Luminate OS",
+      "discover_luminate": "About",
+      "luminate_os": "LuminateOS",
       "support": "Support",
       "download": "Download",
       "download_icon_alt": "Download Icon",

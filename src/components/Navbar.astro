@@ -33,8 +33,10 @@ import en from "../locale/en.json";
     const navbar = document.getElementById("navbar");
 
     menuToggle.addEventListener("click", () => {
-      menuToggle.classList.toggle("active");
+      const isActive = menuToggle.classList.toggle("active");
       navMenu.classList.toggle("active");
+
+      navMenu.style.pointerEvents = isActive ? "auto" : "none";
     });
 
     window.addEventListener("scroll", () => {
@@ -44,5 +46,7 @@ import en from "../locale/en.json";
         navbar.classList.remove("scrolled");
       }
     });
+
+    navMenu.style.pointerEvents = "none";
   }
 </script>
