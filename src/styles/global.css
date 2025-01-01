@@ -44,6 +44,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
+  margin-top: 1rem;
   width: 100%;
   z-index: 1000;
   box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05);
@@ -54,8 +55,8 @@ body {
   box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-.logo img {
-  height: 26px;
+.logo-icon {
+  height: 23px;
   pointer-events: none;
   user-select: none;
 }
@@ -75,7 +76,7 @@ body {
 }
 
 .download-btn {
-  background-color: #b35bff;
+  background-color: #d034ff;
   color: white;
   border: none;
   padding: 0.5rem 1rem;
@@ -149,42 +150,62 @@ body {
 }
 
 .page-content {
-  padding: 2rem 0;
+  padding: 1rem 0 3rem;
 }
 
-/* mobile-specific styles */
-@media (max-width: 768px) {
-  .page-content {
-    padding: 0 1rem;
-  }
-
+/* mobile styles */
+@media (max-width: 1025px) {
   #nav-menu {
     flex-direction: column;
     position: absolute;
     top: 100%;
     right: 0;
-    background-color: rgba(255, 255, 255, 0.95); 
+    background-color: #f8dcff;
     width: 100%;
-    padding: 0;
-    overflow: hidden;
+    padding: 1rem;
+    align-items: left;
     max-height: 0;
     opacity: 0;
+    top: 120%;
     transform: translateY(-20px);
     transition: all 0.3s ease-in-out;
-    gap: 2px;
-    border: 1px solid rgba(0, 0, 0, 0.1); 
-    border-radius: 5px;
-    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1); 
-  }
-
-  #nav-menu li {
-    padding: 0.8rem 1.5rem;
+    gap: 0.5rem;
+    border: 1px solid rgba(200, 19, 255, 0.57);
+    border-radius: 1rem;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
   }
 
   #nav-menu.active {
     max-height: 500px;
     opacity: 1;
     transform: translateY(0);
+  }
+
+  #nav-menu li {
+    padding: 0.8rem 0;
+    text-align: left;
+    justify-content: space-between;
+    align-items: left;
+    font-size: 1rem;
+    font-weight: 500;
+  }
+
+  #nav-menu li button {
+    border: none;
+    margin-left: 1rem;
+    color: #333;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: left;
+    width: 95%;
+  }
+
+  #nav-menu li img {
+    margin-left: 0.5rem;
+    height: 20px;
+    width: 20px;
   }
 
   #navbar {
@@ -196,7 +217,24 @@ body {
     display: block;
   }
 
-  .logo img {
-    margin-top: 5px;
+  .download-btn {
+    background-color: #d034ff;
+    height: 50px;
+    border-radius: 15px;
+    position: relative;
+  }
+
+  .download-text {
+    color: white;
+    margin-left: 1rem;
+  }
+
+  .download-icon {
+    position: absolute;
+    right: 5%;
+  }
+  
+  .logo-icon {
+    height: 20px;
   }
 }
