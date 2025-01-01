@@ -148,6 +148,10 @@ body {
   background: #b35bff;
 }
 
+.page-content {
+  padding: 2rem 0;
+}
+
 /* mobile-specific styles */
 @media (max-width: 768px) {
   .page-content {
