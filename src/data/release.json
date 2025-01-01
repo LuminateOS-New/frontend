@@ -9,17 +9,14 @@
         {
           "device": "Xiaomi 13 Pro",
           "version": "1.0.3",
-          "image": "/images/xiaomi-13-pro.png"
+          "image": "/images/xiaomi-13-pro.png",
+          "details": "The Xiaomi 13 Pro features Luminate OS 1.0.3, which includes enhanced performance, better battery optimization, and security improvements."
         },
         {
           "device": "Samsung Galaxy S23",
           "version": "1.0.2",
-          "image": "/images/samsung-galaxy-s23.png"
-        },
-        {
-          "device": "Redmi Note 12 Pro",
-          "version": "1.0.2",
-          "image": "/images/redmi-note-12-pro.png"
+          "image": "/images/samsung-galaxy-s23.png",
+          "details": "The Samsung Galaxy S23 runs Luminate OS 1.0.2, optimized for multitasking, high-quality camera usage, and extended battery life."
         }
       ]
     },
@@ -32,17 +29,14 @@
         {
           "device": "Xiaomi 13 Pro",
           "version": "1.5",
-          "image": "/images/xiaomi-13-pro.png"
+          "image": "/images/xiaomi-13-pro.png",
+          "details": "The Xiaomi 13 Pro on Luminate OS 1.5 Beta includes experimental features, improved UI responsiveness, and early access updates."
         },
         {
           "device": "Samsung Galaxy S23",
           "version": "1.5",
-          "image": "/images/samsung-galaxy-s23.png"
-        },
-        {
-          "device": "Redmi Note 12 Pro",
-          "version": "1.5",
-          "image": "/images/redmi-note-12-pro.png"
+          "image": "/images/samsung-galaxy-s23.png",
+          "details": "Luminate OS 1.5 Beta for the Samsung Galaxy S23 delivers test builds for enhanced multitasking and experimental features."
         }
       ]
     }
