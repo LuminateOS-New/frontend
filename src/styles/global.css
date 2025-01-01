@@ -73,10 +73,11 @@ body {
   color: #333;
   font-size: 1rem;
   font-weight: 500;
+  transform: translateY(50%);
 }
 
 .download-btn {
-  background-color: #d034ff;
+  background-color: #b35bff;
   color: white;
   border: none;
   padding: 0.5rem 1rem;
@@ -153,10 +154,11 @@ body {
   padding: 1rem 0 3rem;
 }
 
-/* mobile styles */
+/* mobile-specific styles */
 @media (max-width: 1025px) {
   #nav-menu {
     flex-direction: column;
+    align-items: normal;
     position: absolute;
     top: 100%;
     right: 0;
