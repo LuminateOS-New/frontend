@@ -1,10 +1,71 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+
+import releaseData from '../../data/release.json';
 ---
 
 <Layout>
   <div class="page-content">
-    <h1 class="text-5xl font-bold text-center mt-8">Downloads </h1>
+    <h1 class="text-5xl font-bold text-center mt-8">Downloads</h1>
     <p class="text-center mt-4">Here you can find all Luminate releases and other files</p>
+    
+    <div class="releases mt-8">
+      {releaseData.categories.map((category) => (
+        <section class="category mb-12">
+          <div class="os-header flex items-center mb-6">
+            <h2 class="text-2xl font-bold mr-4">{category.header.os}</h2>
+            <span
+              class={`inline-block text-xs px-3 py-1 rounded-full ${
+                category.header.tag === 'Beta'
+                  ? 'bg-red-100 text-red-600'
+                  : 'bg-purple-100 text-purple-600'
+              }`}
+            >
+              {category.header.tag}
+            </span>
+          </div>
+
+          {category.releases.map((release) => (
+            <div
+              class={`release-item p-4 flex items-center justify-between mb-4 ${
+                category.header.tag === 'Beta' ? 'bg-[#FFF1ED]' : 'bg-[#FAEDFF]'
+              }`}
+              style="border-radius: 17px;"
+            >
+              <div class="flex items-center">
+                <img src={release.image} alt={release.device} class="w-16 h-16 mr-4" />
+                <div>
+                  <h3 class="text-lg font-semibold">{release.device}</h3>
+                  <p class="text-sm text-gray-500">
+                    {category.header.os.split(' ')[0]} {release.version} - {category.header.tag}
+                  </p>
+                </div>
+              </div>
+              <div class="actions flex space-x-2">
+                <button
+                  class={`px-6 py-2 rounded-full hover:opacity-90 border transition-all ${
+                    category.header.tag === 'Beta'
+                      ? 'bg-[#FD4141]/10 text-[#FD4141] border-[#FD4141] hover:bg-[#FD4141] hover:text-white'
+                      : 'bg-[#C813FF33] text-[#C813FF] border-[#C813FF] hover:bg-[#C813FF] hover:text-white'
+                  }`}
+                >
+                  More details
+                </button>
+                <button
+                  class={`px-6 py-2 rounded-full flex items-center justify-center space-x-2 transition-all ${
+                    category.header.tag === 'Beta'
+                      ? 'bg-[#FD4141] text-white hover:bg-[#FD4141]/90'
+                      : 'bg-[#C813FF] text-white hover:bg-[#C813FF]/90'
+                  }`}
+                >
+                  <span>Download</span>
+                  <img src="/images/dwnl.svg" alt="Download" class="w-5 h-5" />
+                </button>
+              </div>
+            </div>
+          ))}
+        </section>
+      ))}
+    </div>
   </div>
 </Layout>
