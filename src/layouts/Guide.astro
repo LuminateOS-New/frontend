@@ -31,22 +31,26 @@ if (branch === 'local') {
       rel="stylesheet"
     />
   </head>
-  <body class="flex flex-col min-h-screen bg-white font-figtree">
-    <div class="container mx-auto px-4">
-      <Navbar />
-    </div>
-    <main class="flex-1 w-full mx-auto px-4 py-8">
-      <div class="max-w-4xl mx-auto">
-        <Breadcrumb title={frontmatter.title} />
-        <header class="guide-header">
-          <h1 class="guide-title">{frontmatter.title}</h1>
-          <p class="guide-description">{frontmatter.description}</p>
-        </header>
-        <article class="guide-article">
-          <slot />
-        </article>
+  <body class="font-figtree">
+    <div class="min-h-screen flex flex-col">
+      <div class="container mx-auto px-4">
+        <Navbar />
       </div>
-    </main>
-    <Footer branch={branch} commitSHA={commitSHA} fullCommitSHA={fullCommitSHA} />
+      <main class="flex-1">
+        <div class="container mx-auto px-4 py-8">
+          <div class="max-w-4xl mx-auto">
+            <Breadcrumb title={frontmatter.title} />
+            <header class="guide-header">
+              <h1 class="guide-title">{frontmatter.title}</h1>
+              <p class="guide-description">{frontmatter.description}</p>
+            </header>
+            <article class="guide-article">
+              <slot />
+            </article>
+          </div>
+        </div>
+      </main>
+      <Footer branch={branch} commitSHA={commitSHA} fullCommitSHA={fullCommitSHA} />
+    </div>
   </body>
 </html>
