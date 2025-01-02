@@ -14,11 +14,11 @@ import en from "../locale/en.json";
     <span></span>
   </button>
   <ul id="nav-menu">
-    <li><button>{en.navbar.discover_luminate}</button></li>
-    <li><button>{en.navbar.luminate_os}</button></li>
-    <li><button>{en.navbar.support}</button></li>
+    <li><button data-url="/about">{en.navbar.discover_luminate}</button></li>
+    <li><button data-url="/os">{en.navbar.luminate_os}</button></li>
+    <li><button data-url="/support">{en.navbar.support}</button></li>
     <li>
-      <button class="download-btn">
+      <button data-url="/downloads" class="download-btn">
         <span class="download-text">{en.navbar.download}</span>
         <img src="/images/dwnl.svg" alt={en.navbar.download_icon_alt} class="download-icon" />
       </button>
@@ -31,6 +31,15 @@ import en from "../locale/en.json";
     const menuToggle = document.getElementById("menu-toggle");
     const navMenu = document.getElementById("nav-menu");
     const navbar = document.getElementById("navbar");
+
+    navMenu.querySelectorAll("button[data-url]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const url = button.getAttribute("data-url");
+        if (url) {
+          window.location.href = url;
+        }
+      });
+    });
 
     menuToggle.addEventListener("click", () => {
       const isActive = menuToggle.classList.toggle("active");
