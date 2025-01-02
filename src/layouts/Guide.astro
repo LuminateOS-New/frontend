@@ -1,0 +1,56 @@
+---
+import '../styles/global.css';
+import '../styles/guide.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+const { frontmatter } = Astro.props;
+let branch = import.meta.env.CF_PAGES_BRANCH || 'local';
+let commitSHA = '';
+let fullCommitSHA = '';
+if (branch === 'local') {
+  commitSHA = 'local';
+  fullCommitSHA = 'local';
+} else {
+  if (import.meta.env.CF_PAGES_COMMIT_SHA) {
+    commitSHA = import.meta.env.CF_PAGES_COMMIT_SHA.slice(0, 7);
+    fullCommitSHA = import.meta.env.CF_PAGES_COMMIT_SHA;
+  } else {
+    commitSHA = 'unknown';
+    fullCommitSHA = 'unknown';
+  }
+}
+---
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{frontmatter.title || 'Guide'}</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="font-figtree">
+    <div class="min-h-screen flex flex-col">
+      <div class="container mx-auto px-4">
+        <Navbar />
+      </div>
+      <main class="flex-1">
+        <div class="container mx-auto px-4 py-8">
+          <div class="max-w-4xl mx-auto">
+            <Breadcrumb title={frontmatter.title} />
+            <header class="guide-header">
+              <h1 class="guide-title">{frontmatter.title}</h1>
+              <p class="guide-description">{frontmatter.description}</p>
+            </header>
+            <article class="guide-article">
+              <slot />
+            </article>
+          </div>
+        </div>
+      </main>
+      <Footer branch={branch} commitSHA={commitSHA} fullCommitSHA={fullCommitSHA} />
+    </div>
+  </body>
+</html>

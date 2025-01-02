@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;700;900&display=swap');
+
+body {
+  font-family: 'Figtree', sans-serif;
+  background-color: white;
+}
+
+.section-title {
+  color: #8A00DE;
+  text-transform: uppercase;
+}
+
+.section-item {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.section-item::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: black;
+  transition: width 0.3s ease;
+}
+
+.section-item:hover::after {
+  width: 100%;
+}
+
+/* directives (don't modify) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* navbar styles begin here */
+#navbar {
+  background-color: white;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  margin-top: 1rem;
+  width: 100%;
+  z-index: 1000;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05);
+  transition: border-bottom 0.3s ease, box-shadow 0.3s ease;
+}
+
+#navbar.scrolled {
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo-icon {
+  height: 23px;
+  pointer-events: none;
+  user-select: none;
+}
+
+#nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  align-items: center;
+}
+
+#nav-menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 1rem;
+  font-weight: 500;
+  transform: translateY(50%);
+}
+
+.download-btn {
+  background-color: #b35bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.download-btn img {
+  margin-left: 0.5rem;
+  height: 20px;
+  width: 20px;
+}
+
+.download-btn:hover {
+  background-color: #a14ee0;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 25px;
+  height: 20px;
+  position: relative;
+}
+
+.menu-toggle span {
+  display: block;
+  position: absolute;
+  height: 1.5px;
+  width: 100%;
+  background: #333;
+  left: 0;
+  transform-origin: center;
+  transition: all 0.3s ease-in-out;
+}
+
+.menu-toggle span:nth-child(1) {
+  top: 0px;
+}
+
+.menu-toggle span:nth-child(2) {
+  top: 9px;
+}
+
+.menu-toggle span:nth-child(3) {
+  top: 18px;
+}
+
+.menu-toggle.active span:nth-child(1) {
+  transform: rotate(45deg);
+  top: 9px;
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: rotate(-45deg);
+  top: 9px;
+}
+
+.menu-toggle.active span {
+  background: #b35bff;
+}
+
+.page-content {
+  padding: 1rem 3rem 3rem;
+}
+
+/* mobile-specific styles */
+@media (max-width: 1025px) {
+  #nav-menu {
+    flex-direction: column;
+    align-items: normal;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #f8dcff;
+    width: 100%;
+    padding: 1rem;
+    align-items: left;
+    max-height: 0;
+    opacity: 0;
+    top: 120%;
+    transform: translateY(-20px);
+    transition: all 0.3s ease-in-out;
+    gap: 0.5rem;
+    border: 1px solid rgba(200, 19, 255, 0.57);
+    border-radius: 1rem;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+
+  #nav-menu.active {
+    max-height: 500px;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  #nav-menu li {
+    padding: 0.5rem 0;
+    text-align: left;
+    justify-content: space-between;
+    align-items: left;
+    font-size: 1rem;
+    font-weight: 500;
+  }
+
+  #nav-menu li button {
+    border: none;
+    margin: 0 1rem;
+    width: 92%;
+    color: #333;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: left;
+
+  }
+
+  #nav-menu li img {
+    margin-left: 0.5rem;
+    height: 20px;
+    width: 20px;
+  }
+
+  #navbar {
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .download-btn {
+    background-color: #d034ff;
+    height: 50px;
+    border-radius: 15px;
+    position: relative;
+  }
+
+  .download-text {
+    color: white;
+    margin-left: 1rem;
+  }
+
+  .download-icon {
+    position: absolute;
+    right: 5%;
+  }
+  
+  .logo-icon {
+    height: 20px;
+  }
+}
