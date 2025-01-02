@@ -3,6 +3,7 @@ import '../styles/global.css';
 import '../styles/guide.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
 
 const { frontmatter } = Astro.props;
 
@@ -39,6 +40,7 @@ if (branch === 'local') {
       <Navbar />
     </div>
     <main class="page-content" style="text-align: left; margin: 2rem 3rem; padding-left: 2rem;">
+      <Breadcrumb title={frontmatter.title} />
       <header class="guide-header">
         <h1 class="guide-title">{frontmatter.title}</h1>
         <p class="guide-description">{frontmatter.description}</p>
