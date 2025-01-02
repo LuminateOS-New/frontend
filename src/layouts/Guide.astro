@@ -1,7 +1,10 @@
 ---
 import '../styles/global.css';
+import '../styles/guide.css';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+
+const { frontmatter } = Astro.props;
 
 let branch = import.meta.env.CF_PAGES_BRANCH || 'local';
 let commitSHA = '';
@@ -25,7 +28,7 @@ if (branch === 'local') {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Luminate</title>
+    <title>{frontmatter.title || 'Guide'}</title>
     <link
       href="https://fonts.googleapis.com/css2?family=Figtree&display=swap"
       rel="stylesheet"
@@ -35,8 +38,14 @@ if (branch === 'local') {
     <div class="container mx-auto px-4">
       <Navbar />
     </div>
-    <main class="flex-grow">
-      <slot />
+    <main class="page-content" style="text-align: left; margin: 2rem 3rem; padding-left: 2rem;">
+      <header class="guide-header">
+        <h1 class="guide-title">{frontmatter.title}</h1>
+        <p class="guide-description">{frontmatter.description}</p>
+      </header>
+      <article class="guide-article">
+        <slot />
+      </article>
     </main>
     <Footer branch={branch} commitSHA={commitSHA} fullCommitSHA={fullCommitSHA} />
   </body>
