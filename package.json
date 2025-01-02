@@ -11,8 +11,10 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.3",
-    "@astrojs/tailwind": "^5.1.0",
-    "astro": "^4.15.4",
+    "@astrojs/mdx": "^4.0.3",
+    "@astrojs/tailwind": "^6.0.0-alpha.0",
+    "astro": "^5.1.1",
+    "mdx": "^0.3.1",
     "tailwindcss": "^3.4.11",
     "typescript": "^5.6.2"
   }

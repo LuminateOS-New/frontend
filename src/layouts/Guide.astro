@@ -1,0 +1,43 @@
+---
+import '../styles/global.css';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+
+let branch = import.meta.env.CF_PAGES_BRANCH || 'local';
+let commitSHA = '';
+let fullCommitSHA = '';
+
+if (branch === 'local') {
+  commitSHA = 'local';
+  fullCommitSHA = 'local';
+} else {
+  if (import.meta.env.CF_PAGES_COMMIT_SHA) {
+    commitSHA = import.meta.env.CF_PAGES_COMMIT_SHA.slice(0, 7);
+    fullCommitSHA = import.meta.env.CF_PAGES_COMMIT_SHA;
+  } else {
+    commitSHA = 'unknown';
+    fullCommitSHA = 'unknown';
+  }
+}
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luminate</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="font-figtree flex flex-col min-h-screen">
+    <div class="container mx-auto px-4">
+      <Navbar />
+    </div>
+    <main class="flex-grow">
+      <slot />
+    </main>
+    <Footer branch={branch} commitSHA={commitSHA} fullCommitSHA={fullCommitSHA} />
+  </body>
+</html>
